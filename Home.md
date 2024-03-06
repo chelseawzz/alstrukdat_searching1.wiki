@@ -77,21 +77,27 @@ Bisa dilihat bahwa menggunakan Binary Search kita hanya membutuhkan 7 step untuk
 
 Contoh lainnya adalah : 
 Misalkan kita ingin mencari suatu kata dalam kamus yang terdapat 240.000 kata.
+
 Pertanyaannya?
+
 Jika kita menggunakan simple searching berapa banyak kemungkinan terburuk yang terjadi?
+
 Jawabanya adalah 240.000
+
 Kenapa???
+
 Hal ini jika kata yang dicari berada di akhir kamus.
 
-Namun,apa yang terjadi jika kita menggunakan Binary Search??``````
+Namun,apa yang terjadi jika kita menggunakan Binary Search??
 
 ![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/9cf3dd2a-1a23-4f56-9165-2e0e2ab1885f)
 
 Ya,hanya 18 Step kemungkinan yang terjadi.
-Hal ini dikarenakan kita akan mengelimansi setiap setengah dari angka ya ng kita tebak.
+Hal ini dikarenakan kita akan mengelimansi setiap setengah dari angka yang kita tebak.
 
 Konsep Pencarian bisa kita aplikasikan seperti mencari sebuah kata dalam kamus.
 Misalnya kata tersebut diawali dengan huruf K.
+
 Langkah 1:
 Lakukan pencarian dari halaman 1 kamus tersebut,dimana kita akan membalik halaman satu per satu 
 sampai menemukan halaman yang berisi kata dicari.
@@ -129,7 +135,7 @@ Perbedaan Simple Search dan Binary Search.
 
 ![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/24510c17-eae7-4285-b42c-2e0187e8cf2b)
 
-pada cara yang pertama di mana kita menggunakan simple search 
+pada cara yang pertama di mana kita menggunakan simple search,
 maka kita butuh untuk melakukan pengecekan satu persatu dengan kata lain kalau kita memiliki 100 elemen 
 maka akan membutuhkan 100 kali pengecekan dan bila Terdapat 4 miliar elemen maka akan dibutuhkan 
 up to atau sampai dengan 4. miliar pengecekan juga.
@@ -140,9 +146,9 @@ maka paling banyak Kita akan melakukan 32 kali pengecekan saja.
 
 Atau dengan kata lain simple search menggunakan linear time sedangkan Binary search menggunakan logarithmic time atau log time.
 
-BIG O NOTATION!
+### BIG O NOTATION!
 
-Apa it Big Notation??
+Apa itu Big Notation??
 
 Big notation ini merupakan special notation atau notasi khusus 
 yang bisa kita gunakan untuk mendeskripsikan seberapa cepat suatu algoritma.
@@ -150,7 +156,7 @@ yang bisa kita gunakan untuk mendeskripsikan seberapa cepat suatu algoritma.
 Misalkan kita mempunyai sebuah list n,dengan menggunakan simple search maka akan dilakukan sebanyak n kali.
 Jika ditulikan dalam sebuah operasi maka akan menjadi O(n) atau linear time.
 
-Bagiamana dengan binary search?
+Bagiamana dengan Binary Search?
 
 ![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/93e9c874-6b62-4151-bd7e-d1ed0b7e1cd8)
 
