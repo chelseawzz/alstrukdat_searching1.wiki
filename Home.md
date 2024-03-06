@@ -20,6 +20,7 @@ Algoritma Searching terbagi atas 2:
 
 ### Linear Search atau Simple Search
 Linear Search merupakan sebuah algoritma pencarian yang melakukan pencarian dengan melakukan pencocokan setiap element dari awal hingga ditemukan element yang dicari. Jika kita ilustrasikan sebuah buku maka dan data adalah halaman yang ingin kita cari, maka Linear Searching adalah metode untuk menemukan halaman tersebut dengan membuka satu persatu halaman buku tersebut.
+
 Simple search (problem ) example:
 
 <img width="298" alt="Screenshot 2024-03-06 144412" src="https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/38e3d5ef-0361-4546-bf26-362c2f968a7e">
