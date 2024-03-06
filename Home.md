@@ -1,6 +1,6 @@
 # **Welcome to pengenalan Algoritma Searching!!**
 
-Apa itu algoritma?
+Apa itu Algoritma?
 
 Sederhananya,Algoritma adalah sekumpulan instruksi untuk menyelesaikan sekumpulan tugas tertentu.
 
@@ -18,20 +18,17 @@ Algoritma Searching terbagi atas 2:
 1.	Linear Search atau Simple Search
 2.	Binary Search
 
-1. Linear Search atau Simple Search
+### Linear Search atau Simple Search
 Linear Search merupakan sebuah algoritma pencarian yang melakukan pencarian dengan melakukan pencocokan setiap element dari awal hingga ditemukan element yang dicari. Jika kita ilustrasikan sebuah buku maka dan data adalah halaman yang ingin kita cari, maka Linear Searching adalah metode untuk menemukan halaman tersebut dengan membuka satu persatu halaman buku tersebut. Berikut merupakan ilustrasi dari berjalannya Linear Searching.
-
-Merupakan pencarian yang sederhana dimana akan diperiksa setiap elemen dalam kumpulan 
-data satu per satu hingga elemen yang dicari ditemukan.
 
 Simple search (problem ) example:
 
 <img width="298" alt="Screenshot 2024-03-06 144412" src="https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/38e3d5ef-0361-4546-bf26-362c2f968a7e">
 
-dimana kalian harus menebak angka yang dimaksud.
-Untuk setiap tebakan akan diberi tahu clue jika angka yang diberikan terlalu kecil atau besar.
+Pada kasus diatas kalian diminta untuk menebak angka yang dimaksud.
+Untuk setiap tebakan akan diberi tahu clue jika angka yang diberikan terlalu kecil besar atau tepat.
 
-Solusi dari kasus ini adalah :
+Bagiamana cara memecahkannya??
 Misalkan kalian akan menjawab angka 1.
 Dan apabila angka 1 terlalu kecil maka akan diberikan clue terlalu kecil, 
 sehingga akan dieliminasi 1 angka yaitu angka 1 dan tersisa 99 angka lagi.
@@ -39,7 +36,7 @@ Proses menebak angka ini akan berulang sampai kalian menemukan angka tebakannya.
 Tentu cara ini tidak efektif karena jika angka tebakannya adalah 99 
 maka kemungkinan terburuknya kalian harus menebak sebanyak 99x.
 
-2. Binary Search
+### Binary Search
 Salah satu solusi untuk mengatasi permasalah diatas adalah menggunakan Binary Search.
 Binary Search adalah suatu algoritma yang dimana inputannya merupakan list yang terurut.
 Pada sebuah Kasus angka random 1-100 .Misal kita mulai dari angka 50 yang merupakan nilai tengah.Jika tebakannya terlalu kecil maka kita telah mengeliminasi 50 angka atau setengah dari angka tersebut.
