@@ -25,7 +25,8 @@ Simple search (problem ) example:
 
 <img width="298" alt="Screenshot 2024-03-06 144412" src="https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/38e3d5ef-0361-4546-bf26-362c2f968a7e">
 
-Pada kasus diatas kalian diminta untuk menebak angka yang dimaksud.
+Pada kasus diatas terdiri dari 100 angka random.
+Kalian diminta untuk menebak angka yang dimaksud.
 Untuk setiap tebakan akan diberi tahu clue jika angka yang diberikan terlalu kecil besar atau tepat.
 
 Bagiamana cara memecahkannya??
@@ -139,10 +140,6 @@ Nah di sini Andaikata kita butuh untuk menggambarkan 16 boxes lagi di mana kita 
 Kalau kita memilih algoritma pertama yang memiliki runtime o (log n) berarti akan dibutuhkan sekitar 4 Operation untuk menggambar 16 boxes karena log dari 16 adalah 4. Nah perlu diingat juga ya di sini lognya di sini menggunakan log basis 2
 
 karena nilai log 16 adalah 4 maka kalau kita translasikan ke sini ya kita akan membutuhkan waktu sekitar 0,4 detik, Kenapa bisa 0,4 detik karena akan terdapat 4 Operation di mana di tiap detiknya kita bisa melakukan 10 Operation.
-
-
-
-
 
 
 
