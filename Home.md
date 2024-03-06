@@ -8,14 +8,14 @@ Sederhananya,Algoritma adalah sekumpulan instruksi untuk menyelesaikan sekumpula
 Contohnya seperti algoritma membuat mie instan pada contoh diatas,terdapat langkah-langkah yang harus diikuti
 dalam pembuatan mie.
 
-Algoritma Pencarian (Searching Algorithms)
+A. ALGORITMA PENCARIAN (ALGORITHMS SEARCHING)
 Bertujuan untuk mencari atau menemukan sebuah nilai atau data tertentu dari 
 sekumpulan data yang bisa berbentuk list, array, ataupun bentuk lainnya.
 Algoritma Searching terbagi atas 2:
 1.	Linear Search atau Simple Search
 2.	Binary Search
 
-A.	Linear Search atau Simple Search
+1. Linear Search atau Simple Search
 Merupakan pencarian yang sederhana dimana akan diperiksa setiap elemen dalam kumpulan 
 data satu per satu hingga elemen yang dicari ditemukan.
 
@@ -34,7 +34,7 @@ Proses menebak angka ini akan berulang sampai kalian menemukan angka tebakannya.
 Tentu cara ini tidak efektif karena jika angka tebakannya adalah 99 
 maka kemungkinan terburuknya kalian harus menebak sebanyak 99x.
 
-B.Binary Search
+2. Binary Search
 Salah satu solusi untuk mengatasi permasalah diatas adalah menggunakan Binary Search.
 Binary Search adalah suatu algoritma yang dimana inputannya merupakan list yang terurut.
 Pada sebuah Kasus angka random 1-100 .Misal kita mulai dari angka 50 yang merupakan nilai tengah.Jika tebakannya terlalu kecil maka kita telah mengeliminasi 50 angka atau setengah dari angka tersebut.
@@ -74,7 +74,7 @@ Namun, yang kita ketahui adalah Huruf K itu pasti berada di bagian tengah kamus 
 pasti kita melakukan pencarian dari tengah kamus.
 
 
-**RUNNING TIME DAN BIG O NOTATION**
+**B. RUNNING TIME DAN BIG O NOTATION**
 
 Perbedaan Simple Search dan Binary Search.
 
