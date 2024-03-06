@@ -1,6 +1,7 @@
 # **Welcome to pengenalan Algoritma Searching!!**
 
 Apa itu algoritma?
+
 Sederhananya,Algoritma adalah sekumpulan instruksi untuk menyelesaikan sekumpulan tugas tertentu.
 
 ![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/f97b0215-695c-45bc-9df3-f01971effe69)
@@ -12,11 +13,14 @@ A. ALGORITMA PENCARIAN (ALGORITHMS SEARCHING)
 
 Bertujuan untuk mencari atau menemukan sebuah nilai atau data tertentu dari 
 sekumpulan data yang bisa berbentuk list, array, ataupun bentuk lainnya.
+
 Algoritma Searching terbagi atas 2:
 1.	Linear Search atau Simple Search
 2.	Binary Search
 
 1. Linear Search atau Simple Search
+Linear Search merupakan sebuah algoritma pencarian yang melakukan pencarian dengan melakukan pencocokan setiap element dari awal hingga ditemukan element yang dicari. Jika kita ilustrasikan sebuah buku maka dan data adalah halaman yang ingin kita cari, maka Linear Searching adalah metode untuk menemukan halaman tersebut dengan membuka satu persatu halaman buku tersebut. Berikut merupakan ilustrasi dari berjalannya Linear Searching.
+
 Merupakan pencarian yang sederhana dimana akan diperiksa setiap elemen dalam kumpulan 
 data satu per satu hingga elemen yang dicari ditemukan.
 
