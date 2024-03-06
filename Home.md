@@ -5,6 +5,9 @@ Sederhananya,Algoritma adalah sekumpulan instruksi untuk menyelesaikan sekumpula
 
 ![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/f97b0215-695c-45bc-9df3-f01971effe69)
 
+Contohnya seperti algoritma membuat mie instan pada contoh diatas,terdapat langkah-langkah yang harus diikuti
+dalam pembuatan mie.
+
 Algoritma Pencarian (Searching Algorithms)
 Bertujuan untuk mencari atau menemukan sebuah nilai atau data tertentu dari 
 sekumpulan data yang bisa berbentuk list, array, ataupun bentuk lainnya.
