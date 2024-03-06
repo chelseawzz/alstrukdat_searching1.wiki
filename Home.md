@@ -76,3 +76,35 @@ pasti kita melakukan pencarian dari tengah kamus.
 Perbedaan Simple Search dan Binary Search.
 
 ![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/24510c17-eae7-4285-b42c-2e0187e8cf2b)
+
+pada pendekatan yang pertama atau pada Cara yang pertama di mana kita menggunakan simple search 
+maka kita butuh untuk melakukan pengecekan satu persatu dengan kata lain kalau kita memiliki 100 elemen 
+maka akan membutuhkan 100 kali pengecekan dan bila Terdapat 4 miliar elemen maka akan dibutuhkan 
+up to atau sampai dengan 4 miliar pengecekan juga.
+
+Nah kalau kita menggunakan binary search maka Ketika kita dihadapkan pada 100 item atau 100 elemen itu 
+akan membutuhkan paling buruk sebesar 7 Kali pengecekan dan kalau kita dihadapkan pada 4 miliar item 
+maka paling banyak Kita akan melakukan 32 kali pengecekan saja.
+
+Atau dengan kata lain simple search menggunakan linear time sedangkan Binary search menggunakan ogarithmic time atau log time.
+
+BIG O NOTATION!
+Apa it Big Notation??
+Big notation ini merupakan special notation atau notasi khusus yang bisa kita gunakan untuk mendeskripsikan seberapa cepat suatu algoritma.
+
+Misalkan kita mempunyai sebuah list n,dengan menggunakan simple search maka akan dilakukan sebanyak n kali.
+Jika ditulikan dalam sebuah operasi maka akan menjadi O(n) atau linear time.
+
+Bagiamana dengan binary search?
+
+![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/93e9c874-6b62-4151-bd7e-d1ed0b7e1cd8)
+
+Binary Search menggunakan notasi log O(n) atau dikenal sebagai logarithmic time.
+
+Big O Notation simple Case!
+
+![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/3a80fdd3-3f1c-4ff3-aa20-d1db2aa2e0b4)
+
+
+
+
