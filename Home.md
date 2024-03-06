@@ -40,6 +40,7 @@ maka kemungkinan terburuknya kalian harus menebak sebanyak 99x.
 
 ### Binary Search
 Salah satu solusi untuk mengatasi permasalah diatas adalah menggunakan Binary Search.
+Binary search disebut juga pencarian biner atau pencarian bagi dua.
 Binary Search adalah suatu algoritma yang dimana inputannya merupakan list yang terurut.
 Pada sebuah Kasus angka random 1-100 .Misal kita mulai dari angka 50 yang merupakan nilai tengah.Jika tebakannya terlalu kecil maka kita telah mengeliminasi 50 angka atau setengah dari angka tersebut.
 
