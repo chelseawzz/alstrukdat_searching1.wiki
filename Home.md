@@ -77,15 +77,10 @@ Bisa dilihat bahwa menggunakan Binary Search kita hanya membutuhkan 7 step untuk
 
 Contoh lainnya adalah : 
 Misalkan kita ingin mencari suatu kata dalam kamus yang terdapat 240.000 kata.
-
 Pertanyaannya?
-
 Jika kita menggunakan simple searching berapa banyak kemungkinan terburuk yang terjadi?
-
 Jawabanya adalah 240.000
-
 Kenapa???
-
 Hal ini jika kata yang dicari berada di akhir kamus.
 
 Namun,apa yang terjadi jika kita menggunakan Binary Search??
