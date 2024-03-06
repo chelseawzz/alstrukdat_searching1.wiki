@@ -59,5 +59,15 @@ Namun,apa yang terjadi jika kita menggunakan Binary Search??
 
 ![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/9cf3dd2a-1a23-4f56-9165-2e0e2ab1885f)
 
+Ya,hanya 18 Step kemungkinan yang terjadi.
+Hal ini dikarenakan kita akan mengelimansi setiap setengah dari angka ya ng kita tebak.
+
+Konsep Pencarian bisa kita aplikasikan seperti mencari sebuah kata dalam kamus.
+Misalnya kata tersebut diawali dengan huruf K.
+Langkah 1:
+Lakukan pencarian dari halaman 1 kamus tersebut,dimana kita akan membalik halaman satu per satu 
+sampai menemukan halaman yang berisi kata dicari.
+Namun, yang kita ketahui adalah Huruf K itu pasti berada di bagian tengah kamus sehingga 
+pasti kita melakukan pencarian dari tengah kamus.
 
 
