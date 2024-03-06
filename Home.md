@@ -105,6 +105,39 @@ Big O Notation simple Case!
 
 ![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/3a80fdd3-3f1c-4ff3-aa20-d1db2aa2e0b4)
 
+Misalkan kita mempunyai sebuah persegi berisi 16 kotak.
+Pertanyaannya algoritma manakah yang akan kita gunakan untuk membuat grid seperti gambar diatas?
+
+Algoritma 1:
+Cara pertama untuk membuat 16 kotak adalah dengan menggambarnya satu per satu.
+Jika kita menggunakan Big O notation maka akan diperlukan 16 operasi.
+Maka running time dari algoritma ini adalah simple search,atau O(n).
+
+Algoritma 2:
+Pada cara ke-2 ini lakukan dengan melipat kertas.
+Jika menggunakan Big O notation,melipat kertas 1x berarti telah melakukan 1x operasi.
+
+![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/55a7cd47-8392-485c-bb18-053b74c1b421)
+
+Selanjutnya coba lakukan hal yang sama yaitu melipat kerrtas lagi dan lagi hingga mendapat grid yang diinginkan.
+
+![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/7f70dbd3-4d50-43e7-8efb-cbdaf7e49a06)
+
+Pada lipatan ke-4 kita akan mendapat grid yang diinginkan yaitu 16 kotak.Maka running time dari algoritma ke-2 adalah O (log).
+
+![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/4eed98e1-c512-4dad-8e4f-05efa8feb85b)
+
+![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/9b25cb46-74be-4677-b559-24e93efc1898)
+
+Nah di sini Andaikata kita butuh untuk menggambarkan 16 boxes lagi di mana kita dihadapkan pada pilihan 5 jenis algoritma semisal saja di sini untuk mengerjakan 10 Operation kita membutuhkan waktu 1 detik atau dengan kata lain di sini di tiap detiknya kita bisa menjalankan 10 operation.
+
+Kalau kita memilih algoritma pertama yang memiliki runtime o (log n) berarti akan dibutuhkan sekitar 4 Operation untuk menggambar 16 boxes karena log dari 16 adalah 4. Nah perlu diingat juga ya di sini lognya di sini menggunakan log basis 2
+
+karena nilai log 16 adalah 4 maka kalau kita translasikan ke sini ya kita akan membutuhkan waktu sekitar 0,4 detik, Kenapa bisa 0,4 detik karena akan terdapat 4 Operation di mana di tiap detiknya kita bisa melakukan 10 Operation.
+
+
+
+
 
 
 
