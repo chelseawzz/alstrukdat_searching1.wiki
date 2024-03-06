@@ -9,6 +9,7 @@ Contohnya seperti algoritma membuat mie instan pada contoh diatas,terdapat langk
 dalam pembuatan mie.
 
 A. ALGORITMA PENCARIAN (ALGORITHMS SEARCHING)
+
 Bertujuan untuk mencari atau menemukan sebuah nilai atau data tertentu dari 
 sekumpulan data yang bisa berbentuk list, array, ataupun bentuk lainnya.
 Algoritma Searching terbagi atas 2:
