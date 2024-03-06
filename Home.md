@@ -71,3 +71,8 @@ Namun, yang kita ketahui adalah Huruf K itu pasti berada di bagian tengah kamus 
 pasti kita melakukan pencarian dari tengah kamus.
 
 
+# RUNNING TIME DAN BIG O NOTATION
+
+Perbedaan Simple Search dan Binary Search.
+
+![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/24510c17-eae7-4285-b42c-2e0187e8cf2b)
