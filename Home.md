@@ -1,4 +1,4 @@
-Welcome to pengenalan algoritma searching!!
+# **Welcome to pengenalan algoritma searching!!**
 
 Apa itu algoritma?
 Sederhananya,Algoritma adalah sekumpulan instruksi untuk menyelesaikan sekumpulan tugas tertentu.
@@ -30,4 +30,34 @@ sehingga akan dieliminasi 1 angka yaitu angka 1 dan tersisa 99 angka lagi.
 Proses menebak angka ini akan berulang sampai kalian menemukan angka tebakannya.
 Tentu cara ini tidak efektif karena jika angka tebakannya adalah 99 
 maka kemungkinan terburuknya kalian harus menebak sebanyak 99x.
+
+B.Binary Search
+Salah satu solusi untuk mengatasi permasalah diatas adalah menggunakan Binary Search.
+Binary Search adalah suatu algoritma yang dimana inputannya merupakan list yang terurut.
+Pada sebuah Kasus angka random 1-100 .Misal kita mulai dari angka 50 yang merupakan nilai tengah.Jika tebakannya terlalu kecil maka kita telah mengeliminasi 50 angka atau setengah dari angka tersebut.
+
+![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/98efb6f2-8771-446e-bfd3-9b4cbd8eb36f)
+
+Langkah berikutnya adalah kita akan mengeliminasi setengah dari angka yang tersisa yaitu 75.
+Dan apabila angka tersebut lebih tinggi dari angka tebakan maka kita hanya mempunyai setengah angka tersisa.
+
+![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/81407075-59b1-4029-8306-cea07d98b3b8)
+
+Bisa dilihat bahwa menggunakan Binary Search kita hanya membutuhkan 7 step untuk menebak angka random dari 1-100.
+
+![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/d7f4651a-1601-4203-91a5-2e4ddb8c40fe)
+
+Contoh lainnya adalah : 
+Misalkan kita ingin mencari suatu kata dalam kamus yang terdapat 240.000 kata.
+Pertanyaannya?
+Jika kita menggunakan simple searching berapa banyak kemungkinan terburuk yang terjadi?
+Jawabanya adalah 240.000
+Kenapa???
+Hal ini jika kata yang dicari berada di akhir kamus.
+
+Namun,apa yang terjadi jika kita menggunakan Binary Search??
+
+![image](https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/9cf3dd2a-1a23-4f56-9165-2e0e2ab1885f)
+
+
 
