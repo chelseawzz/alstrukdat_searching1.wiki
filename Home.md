@@ -79,7 +79,7 @@ pasti kita melakukan pencarian dari tengah kamus.
 
 Berikut implementasi dari Binary Search:
 
-'''python
+```python
 
 def binary_search(list,item):
     low = 0
@@ -100,7 +100,7 @@ my_list = [1,3,5,7,9]
 print(binary_search(my_list,3))
 print(binary_search(my_list,-1))
 
-'''
+```
 
 **B. RUNNING TIME DAN BIG O NOTATION**
 
