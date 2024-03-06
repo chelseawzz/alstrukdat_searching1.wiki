@@ -27,9 +27,10 @@ Simple search (problem ) example:
 
 Pada kasus diatas terdiri dari 100 angka random.
 Kalian diminta untuk menebak 1 angka yang dimaksud.
-Untuk setiap tebakan akan diberi tahu clue jika angka yang diberikan terlalu kecil besar atau tepat.
+Untuk setiap tebakan akan diberi tahu clue jika angka yang diberikan terlalu kecil , besar atau tepat.
 
 Bagiamana cara memecahkannya??
+
 Misalkan kalian akan menjawab angka 1.
 Dan apabila angka 1 terlalu kecil maka akan diberikan clue terlalu kecil, 
 sehingga akan dieliminasi 1 angka yaitu angka 1 dan tersisa 99 angka lagi.
