@@ -78,23 +78,32 @@ Namun, yang kita ketahui adalah Huruf K itu pasti berada di bagian tengah kamus 
 pasti kita melakukan pencarian dari tengah kamus.
 
 Berikut ini adalah Implementasi dari Binary Search :
-def binary_search(list,item):
+
+def binary_search(arr, x):
     low = 0
-    high = len(list)-1
-    
-    while low <= high :
-        mid = (low + high)//2
-        guess = list[mid]
-        if guess == item:
-            return mid
-        if guess > item:
+    high = len(arr) - 1
+    mid = 0
+
+    while low <= high:
+        mid = int((high + low) / 2)
+        if arr[mid] < x:
+            low = mid + 1
+        elif arr[mid] > x:
             high = mid - 1
         else:
-            low = mid + 1
-    return None
-    
-my_list = [1,3,5,7,9]
-print(binary_search(my_list,3))
+            return mid
+    return -1
+
+arr = [2, 3, 4, 10, 40]
+x = 10
+
+result = binary_search(arr, x)
+
+if result != -1:
+    print(f"{x} ketemu di index {result}")
+else:
+    print(f"{x} tidak ketemu")
+
 
 **B. RUNNING TIME DAN BIG O NOTATION**
 
