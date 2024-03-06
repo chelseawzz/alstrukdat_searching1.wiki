@@ -43,15 +43,15 @@ Berikut implementasi dari Linear Search:
 ```python
 
 angka = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-
 cari = int(input())
 ketemu = -1
-for i in angka:
-    if (i == cari):
-        ketemu = 1
+for i,n in enumerate(angka): #enumarete digunakan mengakses elemen dan index saat bersamaan
+    if n == cari:
+        ketemu = i
+        break
 
-if (ketemu == 1):
-    print("ketemu")
+if (ketemu != -1):
+    print(f"angka {cari} berada di index {ketemu}")
 else:
     print("gak ketemu")
 
