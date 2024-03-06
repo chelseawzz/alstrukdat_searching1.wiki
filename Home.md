@@ -1,6 +1,6 @@
 # **Welcome to pengenalan Algoritma Searching!!**
 
-Apa itu Algoritma?
+### Apa itu Algoritma?
 
 Sederhananya,Algoritma adalah sekumpulan instruksi untuk menyelesaikan sekumpulan tugas tertentu.
 
