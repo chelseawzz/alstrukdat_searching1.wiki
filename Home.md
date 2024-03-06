@@ -26,7 +26,7 @@ Simple search (problem ) example:
 <img width="298" alt="Screenshot 2024-03-06 144412" src="https://github.com/chelseawzz/alstrukdat_searching1/assets/145815067/38e3d5ef-0361-4546-bf26-362c2f968a7e">
 
 Pada kasus diatas terdiri dari 100 angka random.
-Kalian diminta untuk menebak angka yang dimaksud.
+Kalian diminta untuk menebak 1 angka yang dimaksud.
 Untuk setiap tebakan akan diberi tahu clue jika angka yang diberikan terlalu kecil besar atau tepat.
 
 Bagiamana cara memecahkannya??
