@@ -38,8 +38,28 @@ Proses menebak angka ini akan berulang sampai kalian menemukan angka tebakannya.
 Tentu cara ini tidak efektif karena jika angka tebakannya adalah 99 
 maka kemungkinan terburuknya kalian harus menebak sebanyak 99x.
 
+Berikut implementasi dari Linear Search:
+
+```python
+
+angka = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+cari = int(input())
+ketemu = -1
+for i in angka:
+    if (i == cari):
+        ketemu = 1
+
+if (ketemu == 1):
+    print("ketemu")
+else:
+    print("gak ketemu")
+
+```
+
 ### Binary Search
 Salah satu solusi untuk mengatasi permasalah diatas adalah menggunakan Binary Search.
+
 Binary search disebut juga pencarian biner atau pencarian bagi dua.
 Binary Search adalah suatu algoritma yang dimana inputannya merupakan list yang terurut.
 Pada sebuah Kasus angka random 1-100 .Misal kita mulai dari angka 50 yang merupakan nilai tengah.Jika tebakannya terlalu kecil maka kita telah mengeliminasi 50 angka atau setengah dari angka tersebut.
