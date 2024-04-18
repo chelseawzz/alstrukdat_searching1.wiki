@@ -88,6 +88,7 @@ while True:
 
 
 Penejelasan kode diatas :
+kelas ini dibuat untuk merepresentasikan sebuah mobil dalam sistem antrian.
 
 ```python
 
@@ -98,4 +99,45 @@ class Mobil:
 
 ```
 
-kelas ini dibuat untuk merepresentasikan sebuah mobil dalam sistem antrian.
+Kelas ini merepresentasikan antrian mobil.
+Method enqueue digunakan untuk menambahkan mobil ke dalam antrian. 
+Jika antrian kosong, mobil yang ditambahkan akan menjadi kepala dan ekor antrian. 
+Jika antrian tidak kosong, mobil baru akan ditambahkan di belakang (ekor) antrian.
+
+Method dequeue digunakan untuk mengeluarkan mobil dari antrian. 
+Jika antrian kosong, akan diberikan pesan bahwa tidak ada mobil yang dapat dikeluarkan. 
+Jika antrian tidak kosong, mobil yang berada di kepala antrian akan dikeluarkan.
+Method display digunakan untuk menampilkan isi antrian mobil. 
+Jika antrian kosong, akan diberikan pesan bahwa antrian kosong. 
+Jika tidak, nomor mobil dari setiap mobil dalam antrian akan ditampilkan.
+
+```python
+
+def dequeue(self): 
+        if self.head is None: 
+            print("------------------------------------") 
+            print("| Antrian kosong. Tidak ada mobil yang dapat dikeluarkan. |") 
+            print("------------------------------------") 
+        else: 
+            removed_mobil = self.head 
+            self.head = self.head.next 
+            removed_mobil.next = None 
+            print("---------------------------------------") 
+            print(f"| Mobil {removed_mobil.no_mobil} telah dikeluarkan dari antrian. |") 
+            print("---------------------------------------") 
+
+    def display(self): 
+        if self.head is None: 
+            print("------------------") 
+            print("| Antrian kosong. |") 
+            print("------------------") 
+        else: 
+            current_mobil = self.head 
+            print("--------------------") 
+            print("| Antrian mobil saat ini: |") 
+            while current_mobil is not None: 
+                print(f"| Mobil {current_mobil.no_mobil} |") 
+                current_mobil = current_mobil.next 
+            print("-------------------") 
+
+```
