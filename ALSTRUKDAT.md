@@ -84,3 +84,18 @@ while True:
         print("-----------------------------------------")
 
 ```
+
+
+
+Penejelasan kode diatas :
+
+```python
+
+class Mobil: 
+    def __init__(self, no_mobil): 
+        self.no_mobil = no_mobil 
+        self.next = None 
+
+```
+
+kelas ini dibuat untuk merepresentasikan sebuah mobil dalam sistem antrian.
