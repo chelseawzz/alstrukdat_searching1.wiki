@@ -156,3 +156,44 @@ def dequeue(self):
             print("-------------------") 
 
 ```
+
+Lakukan perulangan atau looping program menampilkan menu untuk pengguna dan menerima input pilihan menu.
+Jika pengguna memilih menu 1, program akan meminta nomor mobil baru dan memanggil method enqueue untuk menambahkan mobil ke dalam antrian.
+Jika pengguna memilih menu 2, program akan memanggil method dequeue untuk mengeluarkan mobil dari antrian.
+Jika pengguna memilih menu 3, program akan memanggil method display untuk menampilkan antrian mobil.
+Jika pengguna memilih menu 4, program akan keluar dari loop dan program berakhir.
+Jika pengguna memasukkan pilihan yang tidak valid, program akan memberikan pesan kesalahan.
+
+
+```python
+
+# Menerima perintah dari pengguna 
+while True: 
+    print("\nMenu:") 
+    print("1. Enqueue (Menambahkan mobil baru)") 
+    print("2. Dequeue (Mengeluarkan mobil)") 
+    print("3. Display (Tampilkan antrian)") 
+    print("4. Keluar") 
+
+    choice = input("Masukkan input 1, 2, 3, atau 4: ") 
+    if choice == '1': 
+        no_mobil = input("Masukkan nomor mobil: ") 
+        if no_mobil.isdigit():
+            queue.enqueue(no_mobil) 
+        else:
+            print("------------------------------------")
+            print("| Nomor mobil harus berupa angka.")
+            print("------------------------------------")
+    elif choice == '2': 
+        queue.dequeue() 
+    elif choice == '3': 
+        queue.display() 
+    elif choice == '4': 
+        print("Terima kasih telah menggunakan layanan antrian mobil.")
+        break 
+    else: 
+        print("-----------------------------------------") 
+        print("| Pilihan tidak valid. Silakan pilih kembali. |") 
+        print("-----------------------------------------")
+
+```
